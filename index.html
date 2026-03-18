@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Weather Explorer</h1>
+            <p>Select a city to view the current weather.</p>
+            <div class="search-container">
+                <input type="text" id="city-search" placeholder="Search any city (e.g. Kathmandu, Nepal)..." autocomplete="off">
+                <ul id="search-results" class="search-results hidden"></ul>
+            </div>
+        </header>
+
+        <main id="weather-content" class="glass-panel">
+            <div class="loading" id="loading-spinner">Fetching weather...</div>
+            <div class="weather-info hidden" id="weather-info">
+                <div class="location-header">
+                    <h2 id="city-name">City</h2>
+                    <span id="country-name" class="country-badge">Country</span>
+                </div>
+                
+                <div class="main-weather">
+                    <div class="temp-block">
+                        <span class="temperature" id="temperature">--°</span>
+                        <span class="condition" id="weather-condition">Condition</span>
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-card">
+                        <span class="detail-label">Wind</span>
+                        <span class="detail-value" id="wind-speed">-- km/h</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="detail-label">Humidity</span>
+                        <span class="detail-value" id="humidity">-- %</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="detail-label">Feels Like</span>
+                        <span class="detail-value" id="apparent-temp">--°</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
